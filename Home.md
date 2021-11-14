@@ -1,2 +1,2 @@
 Welcome to the testMarkdown wiki!
-![image](limin2016/testMarkdown/1.jpeg)
+![image](https://github.com/limin2016/testMarkdown/1.jpeg)
